@@ -1,0 +1,1 @@
+https://github.com/linkstartjs/linkstartjs/tree/0.0.2-fix-windows-copy-plugin
